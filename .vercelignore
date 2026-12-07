@@ -1,0 +1,12 @@
+.env*
+.pglite*
+.superpowers
+.impeccable
+.next
+node_modules
+design-preview
+spike
+*.log
+*.tsbuildinfo
+
+videos

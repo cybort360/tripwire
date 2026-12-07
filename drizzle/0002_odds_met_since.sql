@@ -1,0 +1,1 @@
+ALTER TABLE "rules" ADD COLUMN "odds_met_since" timestamp with time zone;
